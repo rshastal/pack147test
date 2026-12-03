@@ -33,66 +33,9 @@ permalink: /support/
 
 </div>
 </div>
-<!-- CLASS B SHIRTS -->
+<!-- QUESTIONS -->
 <div class="p-12 bg-white">
-  <h2 class="text-2xl font-bold text-cub-blue">Class B Shirts &amp; Sweatshirts</h2>
-  <p class="mt-4 text-lg leading-7">
-    Show your Pack 147 pride! Order a Class B shirt or sweatshirt for your Scout and family. A percentage of every order supports our pack.
-  </p>
-  <p class="mt-4 text-lg leading-7"><strong>Order deadline:</strong> November 30, 2026</p>
-  <p class="mt-2 text-lg leading-7"><strong>Pickup / delivery:</strong> [TBD]</p>
-<p class="mt-6">
-    <a href="https://forms.gle/rWqcawdCJk1bNKUK7" target="_blank" rel="noopener"
-       class="inline-block rounded-xl bg-cub-blue px-6 py-3 text-lg font-bold text-white">
-      Order Shirts &amp; Sweatshirts
-    </a>
-  </p>
-<a href="{{ '/assets/images/ClassBShirts.png' | relative_url }}" target="_blank" rel="noopener">
-    <img src="{{ '/assets/images/ClassBShirts.png' | relative_url }}"
-         alt="Pack Spirit Wear"
-         class="mt-6 w-full max-w-xl rounded-xl"
-         loading="lazy" decoding="async">
-  </a>
-</div>
-<!-- HOLIDAY WREATHS -->
-<div class="p-12 bg-white">
-  <h2 class="text-2xl font-bold text-cub-blue">Holiday Wreaths</h2>
-  <p class="mt-4 text-lg leading-7">
-    Our 2026 Wreath Fundraiser is in partnership with Soulliere Landscaping &amp; Garden Center. Everything is made fresh to order, and <strong>$5 from every item sold goes back to our pack.</strong>
-  </p>
-  <p class="mt-4 text-lg leading-7"><strong>Order deadline:</strong> November 10, 2026</p>
-  <p class="mt-2 text-lg leading-7"><strong>Pickup date:</strong> December 4, 2026</p>
-  <p class="mt-2 text-lg leading-7">Items are made fresh to order and may vary slightly from the photos.</p>
-<a href="{{ '/assets/images/2026WreathFundraiser.png' | relative_url }}" target="_blank" rel="noopener">
-    <img src="{{ '/assets/images/2026WreathFundraiser.png' | relative_url }}"
-         alt="Pack 147 Wreath Fundraiser 2026 Flyer showing all items and prices"
-         class="mt-6 w-full max-w-xl rounded-xl"
-         loading="lazy" decoding="async">
-  </a>
-  <p class="mt-2 text-sm">Tap the image to view full size</p>
-<table class="mt-6 w-full text-lg">
-    <thead>
-      <tr class="text-left font-bold"><th class="py-2">Item</th><th class="py-2">Price</th></tr>
-    </thead>
-    <tbody>
-      <tr><td class="py-2">Fresh Wreath (24" wide)</td><td>$38</td></tr>
-      <tr><td class="py-2">Door Swag with Fresh Greens (18" long)</td><td>$30</td></tr>
-      <tr><td class="py-2">Poinsettia (6.5", assorted pot covers)</td><td>$28</td></tr>
-      <tr><td class="py-2">Solar Cardinal Stake (41.5" tall)</td><td>$25</td></tr>
-      <tr><td class="py-2">Porch Pot #1 (30" tall x 20" wide)</td><td>$50</td></tr>
-      <tr><td class="py-2">Yule Log with Fresh Greens (3 logs, 18" long each)</td><td>$40</td></tr>
-      <tr><td class="py-2">Fresh Sleigh (14" x 14")</td><td>$36</td></tr>
-      <tr><td class="py-2">Fresh Arrangement (18" tall x 12" wide)</td><td>$30</td></tr>
-      <tr><td class="py-2">Porch Pot #2 (36" tall x 22" wide)</td><td>$69</td></tr>
-    </tbody>
-  </table>
-<p class="mt-6">
-    <a href="https://docs.google.com/forms/d/e/1FAIpQLScxI8qoi_nKN_frIMqHO0VkqBfcsxtCWOR-AA0zKCRwydQTzg/viewform?usp=header" target="_blank" rel="noopener"
-       class="inline-block rounded-xl bg-cub-blue px-6 py-3 text-lg font-bold text-white">
-      Order Holiday Wreaths
-    </a>
-  </p>
-<p class="mt-6 text-lg leading-7">
+  <p class="text-lg leading-7">
     Questions about any of our fundraisers? Please visit our <a href="{{ '/contact/' | relative_url }}" class="underline text-cub-blue">Contact</a> page.
   </p>
 </div>
