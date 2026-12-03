@@ -39,11 +39,11 @@ hideTitle: true
         </h2>
       </div>
 
-      <a href="https://calendar.google.com/calendar/render?cid=7qar7h37q33ng9iuto1n4vkejm9n9tau%40import.calendar.google.com"
+      <a href="https://calendar.google.com/calendar/render?cid=33744626b4d45bab325c625fd0b517eb9742d8db2af384b822d03841c4ff8c5f%40group.calendar.google.com"
          target="_blank"
          rel="noopener noreferrer"
          class="inline-flex items-center justify-center px-5 py-3 font-bold transition rounded-xl bg-cub-gold text-cub-blue hover:bg-yellow-300">
-        Open in Google Calendar
+        Add to My Google Calendar
       </a>
     </div>
 
