@@ -95,61 +95,39 @@ title: Cub Scout Pack 147
   </div>
 </section>
 
-<!-- ===== COMING UP — November 2026 =====
+<!-- ===== COMING UP — December 2026 =====
      Cards with a data-expires date hide themselves automatically after that day. -->
 <section id="coming-up" class="cu">
-  <h2 class="cu-title">Coming Up in November</h2>
+  <h2 class="cu-title">Coming Up in December</h2>
 
   <div class="cu-grid">
 
-    <!-- Den & Pack Meetings -->
-    <article class="cu-card">
-      <h3>🏕️ Den &amp; Pack Meetings</h3>
-      <p class="cu-sub">All dens meet on Wednesdays.</p>
+    <!-- Wreath Pickup -->
+    <article class="cu-card cu-urgent" data-expires="2026-12-04">
+      <h3>🎄 Holiday Fundraiser Pickup</h3>
+      <p class="cu-sub">Thank you for supporting Pack 147!</p>
       <ul>
-        <li><strong>Wed, Nov 18</strong> – Den Meetings, 6:30 pm</li>
-        <li><strong>Wed, Dec 2</strong> – Pack Meeting, 6:30 pm</li>
+        <li><strong>Fri, Dec 4, 3:00–6:00 pm</strong> – Pick up your wreaths and holiday orders</li>
       </ul>
     </article>
 
-    <!-- Scouting for Food -->
-    <article class="cu-card">
-      <h3>🥫 Scouting for Food</h3>
-      <p class="cu-sub">Our annual food drive for local families in need.</p>
+    <!-- Pack Meeting -->
+    <article class="cu-card" data-expires="2026-12-05">
+      <h3>🇺🇸 Pack Meeting at the War Memorial</h3>
+      <p class="cu-sub">All dens meet together at the Grosse Pointe War Memorial.</p>
       <ul>
-        <li><strong>Sat, Nov 14, 9:00 am</strong> – Food collection day. Thanks to everyone who helped hand out bags on Nov 7!</li>
+        <li><strong>Sat, Dec 5</strong> – Pack Meeting</li>
+        <li>Wear your Class A uniform</li>
       </ul>
     </article>
 
-    <!-- Wreath Orders -->
-    <article class="cu-card cu-urgent" data-expires="2026-11-10">
-      <h3>🎄 Holiday Wreath Orders</h3>
-      <p class="cu-sub">$5 from every item supports Pack 147.</p>
+    <!-- Den Meetings / Holiday Party -->
+    <article class="cu-card" data-expires="2026-12-16">
+      <h3>🎉 Den Meetings &amp; Holiday Party</h3>
+      <p class="cu-sub">Celebrate the season with your den before winter break!</p>
       <ul>
-        <li><strong>Orders due:</strong> Tue, Nov 10</li>
-        <li><strong>Pickup:</strong> Fri, Dec 4</li>
+        <li><strong>Wed, Dec 16, 6:30 pm</strong> – Den meetings and holiday party</li>
       </ul>
-      <a class="cu-btn" href="/support">Order a Wreath</a>
-    </article>
-
-    <!-- GP Santa Parade -->
-    <article class="cu-card" data-expires="2026-11-27">
-      <h3>🎅 Grosse Pointe Santa Parade</h3>
-      <p class="cu-sub">March with Pack 147 and help welcome Santa to the Pointes!</p>
-      <ul>
-        <li><strong>Fri, Nov 27, 8:15 am</strong> – Pack meets up to march</li>
-        <li>Wear your Class A uniform and dress for the weather</li>
-      </ul>
-    </article>
-
-     <!-- Spirit Wear Orders -->
-    <article class="cu-card cu-urgent" data-expires="2026-11-30">
-      <h3>  Spirit Wear Orders</h3>
-      <p class="cu-sub">Pack 147 shirts &amp; sweatshirts. Every order helps our pack!</p>
-      <ul>
-        <li><strong>Orders due:</strong> Mon, Nov 30</li>
-        </ul>
-        <a class="cu-btn" href="/support">Order Spirit Wear</a>
     </article>
 
   </div>
