@@ -111,16 +111,6 @@ title: Cub Scout Pack 147
       </ul>
     </article>
 
-    <!-- Pack Meeting -->
-    <article class="cu-card" data-expires="2026-12-05">
-      <h3>🇺🇸 Pack Meeting at the War Memorial</h3>
-      <p class="cu-sub">All dens meet together at the Grosse Pointe War Memorial.</p>
-      <ul>
-        <li><strong>Sat, Dec 5</strong> – Pack Meeting</li>
-        <li>Wear your Class A uniform</li>
-      </ul>
-    </article>
-
     <!-- Den Meetings / Holiday Party -->
     <article class="cu-card" data-expires="2026-12-16">
       <h3>🎉 Den Meetings &amp; Holiday Party</h3>
