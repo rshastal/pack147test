@@ -95,28 +95,38 @@ title: Cub Scout Pack 147
   </div>
 </section>
 
-<!-- ===== COMING UP — December 2026 =====
+<!-- ===== COMING UP — January 2027 =====
      Cards with a data-expires date hide themselves automatically after that day. -->
 <section id="coming-up" class="cu">
-  <h2 class="cu-title">Coming Up in December</h2>
+  <h2 class="cu-title">Coming Up in January</h2>
 
   <div class="cu-grid">
 
-    <!-- Wreath Pickup -->
-    <article class="cu-card cu-urgent" data-expires="2026-12-04">
-      <h3>🎄 Holiday Fundraiser Pickup</h3>
-      <p class="cu-sub">Thank you for supporting Pack 147!</p>
+    <!-- Pack & Den Meetings -->
+    <article class="cu-card" data-expires="2027-01-20">
+      <h3>🏕️ Pack &amp; Den Meetings</h3>
+      <p class="cu-sub">Happy New Year! We meet on Wednesdays in the Defer Gym.</p>
       <ul>
-        <li><strong>Fri, Dec 4, 3:00–6:00 pm</strong> – Pick up your wreaths and holiday orders</li>
+        <li data-expires="2027-01-06"><strong>Wed, Jan 6, 6:30 pm</strong> – Pack meeting</li>
+        <li><strong>Wed, Jan 20, 6:30 pm</strong> – Den meetings</li>
       </ul>
     </article>
 
-    <!-- Den Meetings / Holiday Party -->
-    <article class="cu-card" data-expires="2026-12-16">
-      <h3>🎉 Den Meetings &amp; Holiday Party</h3>
-      <p class="cu-sub">Celebrate the season with your den before winter break!</p>
+    <!-- Pinewood Derby Prep (add the date here once it is set) -->
+    <article class="cu-card">
+      <h3>🛠️ Pinewood Derby Prep Day</h3>
+      <p class="cu-sub">Get your car ready to race!</p>
       <ul>
-        <li><strong>Wed, Dec 16, 6:30 pm</strong> – Den meetings and holiday party</li>
+        <li><strong>Date TBD</strong> – Details coming soon</li>
+      </ul>
+    </article>
+
+    <!-- Pinewood Derby (add the date here once it is set) -->
+    <article class="cu-card cu-urgent">
+      <h3>🏁 Pinewood Derby</h3>
+      <p class="cu-sub">Race day for Pack 147!</p>
+      <ul>
+        <li><strong>Saturday, date TBD</strong> – Defer Gym</li>
       </ul>
     </article>
 
